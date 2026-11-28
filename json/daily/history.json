@@ -1521,5 +1521,78 @@
         "url": "https://codeforces.com/problemset/problem/1718/B"
       }
     ]
+  },
+  {
+    "date": "2026-11-29",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2204A",
+        "name": "Passing the Ball",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2204/A"
+      },
+      {
+        "slot": 2,
+        "id": "1353C",
+        "name": "Board Moves",
+        "rating": 1000,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1353/C"
+      },
+      {
+        "slot": 3,
+        "id": "448B",
+        "name": "Suffix Structures",
+        "rating": 1400,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/448/B"
+      },
+      {
+        "slot": 4,
+        "id": "742B",
+        "name": "Arpa’s obvious problem and Mehrdad’s terrible solution",
+        "rating": 1500,
+        "tags": [
+          "brute force",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/742/B"
+      },
+      {
+        "slot": 5,
+        "id": "780C",
+        "name": "Andryusha and Colored Balloons",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar",
+          "graphs",
+          "greedy",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/780/C"
+      },
+      {
+        "slot": 6,
+        "id": "140D",
+        "name": "New Year Contest",
+        "rating": 1800,
+        "tags": [
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/140/D"
+      }
+    ]
   }
 ]
