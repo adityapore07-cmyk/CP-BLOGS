@@ -1594,5 +1594,86 @@
         "url": "https://codeforces.com/problemset/problem/140/D"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "977B",
+        "name": "Two-gram",
+        "rating": 900,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/977/B"
+      },
+      {
+        "slot": 2,
+        "id": "847M",
+        "name": "Weather Tomorrow",
+        "rating": 1000,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/847/M"
+      },
+      {
+        "slot": 3,
+        "id": "2074D",
+        "name": "Counting Points",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "data structures",
+          "geometry",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2074/D"
+      },
+      {
+        "slot": 4,
+        "id": "165C",
+        "name": "Another Problem on Strings",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "brute force",
+          "dp",
+          "math",
+          "strings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/165/C"
+      },
+      {
+        "slot": 5,
+        "id": "1611F",
+        "name": "ATM and Students",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "data structures",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1611/F"
+      },
+      {
+        "slot": 6,
+        "id": "452B",
+        "name": "4-point polyline",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "geometry",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/452/B"
+      }
+    ]
   }
 ]
