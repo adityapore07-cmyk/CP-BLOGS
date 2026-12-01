@@ -1675,5 +1675,78 @@
         "url": "https://codeforces.com/problemset/problem/452/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-01",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "996A",
+        "name": "Hit the Lottery",
+        "rating": 800,
+        "tags": [
+          "dp",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/996/A"
+      },
+      {
+        "slot": 2,
+        "id": "1772C",
+        "name": "Different Differences",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1772/C"
+      },
+      {
+        "slot": 3,
+        "id": "1279B",
+        "name": "Verse For Santa",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1279/B"
+      },
+      {
+        "slot": 4,
+        "id": "1970C1",
+        "name": "Game on Tree (Easy)",
+        "rating": 1400,
+        "tags": [
+          "games"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1970/C1"
+      },
+      {
+        "slot": 5,
+        "id": "729D",
+        "name": "Sea Battle",
+        "rating": 1700,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/729/D"
+      },
+      {
+        "slot": 6,
+        "id": "69E",
+        "name": "Subsegments",
+        "rating": 1800,
+        "tags": [
+          "data structures",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/69/E"
+      }
+    ]
   }
 ]
