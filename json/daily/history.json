@@ -1748,5 +1748,75 @@
         "url": "https://codeforces.com/problemset/problem/69/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-02",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2014B",
+        "name": "Robin Hood and the Major Oak",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2014/B"
+      },
+      {
+        "slot": 2,
+        "id": "987B",
+        "name": "High School: Become Human",
+        "rating": 1100,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/987/B"
+      },
+      {
+        "slot": 3,
+        "id": "1251B",
+        "name": "Binary Palindromes",
+        "rating": 1400,
+        "tags": [
+          "greedy",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1251/B"
+      },
+      {
+        "slot": 4,
+        "id": "316B1",
+        "name": "EKG",
+        "rating": 1500,
+        "tags": [
+          "brute force",
+          "dfs and similar"
+        ],
+        "url": "https://codeforces.com/problemset/problem/316/B1"
+      },
+      {
+        "slot": 5,
+        "id": "585A",
+        "name": "Gennady the Dentist",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/585/A"
+      },
+      {
+        "slot": 6,
+        "id": "797E",
+        "name": "Array Queries",
+        "rating": 2000,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/797/E"
+      }
+    ]
   }
 ]
