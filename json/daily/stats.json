@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-18T09:11:22.487Z",
+  "updatedAt": "2026-12-02T18:18:13.331Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -346,6 +346,9 @@
       "lateSolves": {
         "2026-11-15": [
           "1200D"
+        ],
+        "2026-11-22": [
+          "1156C"
         ]
       },
       "totalSolved": 3,
