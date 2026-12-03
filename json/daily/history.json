@@ -1818,5 +1818,82 @@
         "url": "https://codeforces.com/problemset/problem/797/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "776A",
+        "name": "A Serial Killer",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/776/A"
+      },
+      {
+        "slot": 2,
+        "id": "1641A",
+        "name": "Great Sequence",
+        "rating": 1200,
+        "tags": [
+          "brute force",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1641/A"
+      },
+      {
+        "slot": 3,
+        "id": "508B",
+        "name": "Anton and currency you all know",
+        "rating": 1300,
+        "tags": [
+          "greedy",
+          "math",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/508/B"
+      },
+      {
+        "slot": 4,
+        "id": "1375C",
+        "name": "Element Extermination",
+        "rating": 1400,
+        "tags": [
+          "constructive algorithms",
+          "data structures",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1375/C"
+      },
+      {
+        "slot": 5,
+        "id": "420B",
+        "name": "Online Meeting",
+        "rating": 1800,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/420/B"
+      },
+      {
+        "slot": 6,
+        "id": "1794D",
+        "name": "Counting Factorizations",
+        "rating": 1900,
+        "tags": [
+          "combinatorics",
+          "divide and conquer",
+          "dp",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1794/D"
+      }
+    ]
   }
 ]
