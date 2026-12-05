@@ -1895,5 +1895,78 @@
         "url": "https://codeforces.com/problemset/problem/1794/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-05",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1883A",
+        "name": "Morning",
+        "rating": 800,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1883/A"
+      },
+      {
+        "slot": 2,
+        "id": "1245B",
+        "name": "Restricted RPS",
+        "rating": 1200,
+        "tags": [
+          "constructive algorithms",
+          "dp",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1245/B"
+      },
+      {
+        "slot": 3,
+        "id": "2134C",
+        "name": "Even Larger",
+        "rating": 1200,
+        "tags": [
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2134/C"
+      },
+      {
+        "slot": 4,
+        "id": "1623C",
+        "name": "Balanced Stone Heaps",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1623/C"
+      },
+      {
+        "slot": 5,
+        "id": "1904D1",
+        "name": "Set To Max (Easy Version)",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1904/D1"
+      },
+      {
+        "slot": 6,
+        "id": "1283E",
+        "name": "New Year Parties",
+        "rating": 1800,
+        "tags": [
+          "dp",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1283/E"
+      }
+    ]
   }
 ]
