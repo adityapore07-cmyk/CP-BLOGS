@@ -1968,5 +1968,75 @@
         "url": "https://codeforces.com/problemset/problem/1283/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-06",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1777B",
+        "name": "Emordnilap",
+        "rating": 900,
+        "tags": [
+          "combinatorics",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1777/B"
+      },
+      {
+        "slot": 2,
+        "id": "1165B",
+        "name": "Polycarp Training",
+        "rating": 1000,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1165/B"
+      },
+      {
+        "slot": 3,
+        "id": "632A",
+        "name": "Grandma Laura and Apples",
+        "rating": 1200,
+        "tags": [],
+        "url": "https://codeforces.com/problemset/problem/632/A"
+      },
+      {
+        "slot": 4,
+        "id": "1633D",
+        "name": "Make Them Equal",
+        "rating": 1600,
+        "tags": [
+          "dp",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1633/D"
+      },
+      {
+        "slot": 5,
+        "id": "333A",
+        "name": "Secrets",
+        "rating": 1600,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/333/A"
+      },
+      {
+        "slot": 6,
+        "id": "883H",
+        "name": "Palindromic Cut",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/883/H"
+      }
+    ]
   }
 ]
