@@ -2038,5 +2038,78 @@
         "url": "https://codeforces.com/problemset/problem/883/H"
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1398A",
+        "name": "Bad Triangle",
+        "rating": 800,
+        "tags": [
+          "geometry",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1398/A"
+      },
+      {
+        "slot": 2,
+        "id": "225A",
+        "name": "Dice Tower",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/225/A"
+      },
+      {
+        "slot": 3,
+        "id": "1650D",
+        "name": "Twist the Permutation",
+        "rating": 1300,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1650/D"
+      },
+      {
+        "slot": 4,
+        "id": "2097A",
+        "name": "Sports Betting",
+        "rating": 1400,
+        "tags": [
+          "2-sat",
+          "brute force",
+          "math",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2097/A"
+      },
+      {
+        "slot": 5,
+        "id": "524A",
+        "name": "Возможно, вы знаете этих людей?",
+        "rating": 1600,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/524/A"
+      },
+      {
+        "slot": 6,
+        "id": "333B",
+        "name": "Chips",
+        "rating": 1800,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/333/B"
+      }
+    ]
   }
 ]
