@@ -2111,5 +2111,83 @@
         "url": "https://codeforces.com/problemset/problem/333/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-08",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1348A",
+        "name": "Феникс и баланс",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1348/A"
+      },
+      {
+        "slot": 2,
+        "id": "2261C",
+        "name": "Я знаю миллион вещей",
+        "rating": 1000,
+        "tags": [
+          "games",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2261/C"
+      },
+      {
+        "slot": 3,
+        "id": "1260B",
+        "name": "Получи два нуля",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1260/B"
+      },
+      {
+        "slot": 4,
+        "id": "1931E",
+        "name": "Аня и подарок на День святого Валентина",
+        "rating": 1400,
+        "tags": [
+          "games",
+          "greedy",
+          "math",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1931/E"
+      },
+      {
+        "slot": 5,
+        "id": "71C",
+        "name": "Рыцари круглого стола",
+        "rating": 1600,
+        "tags": [
+          "dp",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/71/C"
+      },
+      {
+        "slot": 6,
+        "id": "1976D",
+        "name": "Инвертируемые скобочные последовательности",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "combinatorics",
+          "data structures",
+          "divide and conquer",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1976/D"
+      }
+    ]
   }
 ]
