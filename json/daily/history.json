@@ -2189,5 +2189,80 @@
         "url": "https://codeforces.com/problemset/problem/1976/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2053A",
+        "name": "Tender Carpenter",
+        "rating": 800,
+        "tags": [
+          "dp",
+          "geometry",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2053/A"
+      },
+      {
+        "slot": 2,
+        "id": "177D1",
+        "name": "Encrypting Messages",
+        "rating": 1200,
+        "tags": [
+          "brute force"
+        ],
+        "url": "https://codeforces.com/problemset/problem/177/D1"
+      },
+      {
+        "slot": 3,
+        "id": "2033C",
+        "name": "Sakurako's Field Trip",
+        "rating": 1400,
+        "tags": [
+          "dp",
+          "greedy",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2033/C"
+      },
+      {
+        "slot": 4,
+        "id": "485A",
+        "name": "Factory",
+        "rating": 1400,
+        "tags": [
+          "implementation",
+          "math",
+          "matrices"
+        ],
+        "url": "https://codeforces.com/problemset/problem/485/A"
+      },
+      {
+        "slot": 5,
+        "id": "1498C",
+        "name": "Planar Reflections",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1498/C"
+      },
+      {
+        "slot": 6,
+        "id": "1725H",
+        "name": "Hot Black Hot White",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1725/H"
+      }
+    ]
   }
 ]
