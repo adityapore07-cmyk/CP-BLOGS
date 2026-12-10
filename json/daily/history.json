@@ -2264,5 +2264,78 @@
         "url": "https://codeforces.com/problemset/problem/1725/H"
       }
     ]
+  },
+  {
+    "date": "2026-12-10",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2176B",
+        "name": "Optimal Shifts",
+        "rating": 1000,
+        "tags": [
+          "bitmasks",
+          "greedy",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2176/B"
+      },
+      {
+        "slot": 2,
+        "id": "758B",
+        "name": "Blown Garland",
+        "rating": 1100,
+        "tags": [
+          "brute force",
+          "implementation",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/758/B"
+      },
+      {
+        "slot": 3,
+        "id": "844B",
+        "name": "Rectangles",
+        "rating": 1300,
+        "tags": [
+          "combinatorics",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/844/B"
+      },
+      {
+        "slot": 4,
+        "id": "849B",
+        "name": "Tell Your World",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "geometry"
+        ],
+        "url": "https://codeforces.com/problemset/problem/849/B"
+      },
+      {
+        "slot": 5,
+        "id": "1846F",
+        "name": "Rudolph and Mimic",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms",
+          "implementation",
+          "interactive"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1846/F"
+      },
+      {
+        "slot": 6,
+        "id": "501D",
+        "name": "Misha and Permutations Summation",
+        "rating": 2000,
+        "tags": [
+          "data structures"
+        ],
+        "url": "https://codeforces.com/problemset/problem/501/D"
+      }
+    ]
   }
 ]
