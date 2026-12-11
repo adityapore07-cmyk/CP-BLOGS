@@ -2337,5 +2337,85 @@
         "url": "https://codeforces.com/problemset/problem/501/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1829D",
+        "name": "Gold Rush",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "dfs and similar",
+          "dp",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1829/D"
+      },
+      {
+        "slot": 2,
+        "id": "1418A",
+        "name": "Buying Torches",
+        "rating": 1000,
+        "tags": [
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1418/A"
+      },
+      {
+        "slot": 3,
+        "id": "1452B",
+        "name": "Toy Blocks",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "greedy",
+          "math",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1452/B"
+      },
+      {
+        "slot": 4,
+        "id": "2063C",
+        "name": "Remove Exactly Two",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "greedy",
+          "sortings",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2063/C"
+      },
+      {
+        "slot": 5,
+        "id": "734D",
+        "name": "Anton and Chess",
+        "rating": 1700,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/734/D"
+      },
+      {
+        "slot": 6,
+        "id": "1791G2",
+        "name": "Teleporters (Hard Version)",
+        "rating": 1900,
+        "tags": [
+          "binary search",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1791/G2"
+      }
+    ]
   }
 ]
