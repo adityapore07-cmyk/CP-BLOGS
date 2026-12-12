@@ -2417,5 +2417,78 @@
         "url": "https://codeforces.com/problemset/problem/1791/G2"
       }
     ]
+  },
+  {
+    "date": "2026-12-12",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "266A",
+        "name": "Stones on the Table",
+        "rating": 800,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/266/A"
+      },
+      {
+        "slot": 2,
+        "id": "725B",
+        "name": "Food on the Plane",
+        "rating": 1200,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/725/B"
+      },
+      {
+        "slot": 3,
+        "id": "1194C",
+        "name": "From S To T",
+        "rating": 1300,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1194/C"
+      },
+      {
+        "slot": 4,
+        "id": "233B",
+        "name": "Non-square Equation",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "brute force",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/233/B"
+      },
+      {
+        "slot": 5,
+        "id": "2262A2",
+        "name": "Floor of MEX (Hard Version)",
+        "rating": 1800,
+        "tags": [
+          "dp",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2262/A2"
+      },
+      {
+        "slot": 6,
+        "id": "808D",
+        "name": "Array Division",
+        "rating": 1900,
+        "tags": [
+          "binary search",
+          "data structures",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/808/D"
+      }
+    ]
   }
 ]
