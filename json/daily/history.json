@@ -2490,5 +2490,79 @@
         "url": "https://codeforces.com/problemset/problem/808/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-13",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2247A",
+        "name": "Zero Sum",
+        "rating": 800,
+        "tags": [
+          "constructive algorithms",
+          "dp",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2247/A"
+      },
+      {
+        "slot": 2,
+        "id": "1097B",
+        "name": "Petr and a Combination Lock",
+        "rating": 1200,
+        "tags": [
+          "bitmasks",
+          "brute force",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1097/B"
+      },
+      {
+        "slot": 3,
+        "id": "1923C",
+        "name": "Find B",
+        "rating": 1400,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1923/C"
+      },
+      {
+        "slot": 4,
+        "id": "527C",
+        "name": "Glass Carving",
+        "rating": 1500,
+        "tags": [
+          "binary search",
+          "data structures",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/527/C"
+      },
+      {
+        "slot": 5,
+        "id": "138A",
+        "name": "Literature Lesson",
+        "rating": 1600,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/138/A"
+      },
+      {
+        "slot": 6,
+        "id": "1210C",
+        "name": "Kamil and Making a Stream",
+        "rating": 2000,
+        "tags": [
+          "math",
+          "number theory",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1210/C"
+      }
+    ]
   }
 ]
