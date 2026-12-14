@@ -2564,5 +2564,82 @@
         "url": "https://codeforces.com/problemset/problem/1210/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1265A",
+        "name": "Beautiful String",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1265/A"
+      },
+      {
+        "slot": 2,
+        "id": "2123C",
+        "name": "Prefix Min and Suffix Max",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "data structures"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2123/C"
+      },
+      {
+        "slot": 3,
+        "id": "161A",
+        "name": "Dress'em in Vests!",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "brute force",
+          "greedy",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/161/A"
+      },
+      {
+        "slot": 4,
+        "id": "245D",
+        "name": "Restoring Table",
+        "rating": 1500,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/245/D"
+      },
+      {
+        "slot": 5,
+        "id": "1637D",
+        "name": "Yet Another Minimization Problem",
+        "rating": 1800,
+        "tags": [
+          "dp",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1637/D"
+      },
+      {
+        "slot": 6,
+        "id": "729E",
+        "name": "Subordinates",
+        "rating": 1900,
+        "tags": [
+          "constructive algorithms",
+          "data structures",
+          "graphs",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/729/E"
+      }
+    ]
   }
 ]
