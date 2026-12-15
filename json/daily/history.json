@@ -2641,5 +2641,78 @@
         "url": "https://codeforces.com/problemset/problem/729/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-15",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1971C",
+        "name": "Clock and Strings",
+        "rating": 900,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1971/C"
+      },
+      {
+        "slot": 2,
+        "id": "1221B",
+        "name": "Knights",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1221/B"
+      },
+      {
+        "slot": 3,
+        "id": "1822D",
+        "name": "Super-Permutation",
+        "rating": 1200,
+        "tags": [
+          "constructive algorithms",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1822/D"
+      },
+      {
+        "slot": 4,
+        "id": "550B",
+        "name": "Preparing Olympiad",
+        "rating": 1400,
+        "tags": [
+          "bitmasks",
+          "brute force"
+        ],
+        "url": "https://codeforces.com/problemset/problem/550/B"
+      },
+      {
+        "slot": 5,
+        "id": "895B",
+        "name": "XK Segments",
+        "rating": 1700,
+        "tags": [
+          "binary search",
+          "math",
+          "sortings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/895/B"
+      },
+      {
+        "slot": 6,
+        "id": "161D",
+        "name": "Distance in Tree",
+        "rating": 1800,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/161/D"
+      }
+    ]
   }
 ]
