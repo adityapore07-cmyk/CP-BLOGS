@@ -2714,5 +2714,89 @@
         "url": "https://codeforces.com/problemset/problem/161/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1706A",
+        "name": "Another String Minimization Problem",
+        "rating": 800,
+        "tags": [
+          "2-sat",
+          "constructive algorithms",
+          "greedy",
+          "string suffix structures",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1706/A"
+      },
+      {
+        "slot": 2,
+        "id": "960A",
+        "name": "Check the string",
+        "rating": 1200,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/960/A"
+      },
+      {
+        "slot": 3,
+        "id": "1461B",
+        "name": "Find the Spruce",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "dp",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1461/B"
+      },
+      {
+        "slot": 4,
+        "id": "2257D",
+        "name": "Bermuda Rectangle",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "implementation",
+          "math",
+          "number theory",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2257/D"
+      },
+      {
+        "slot": 5,
+        "id": "2006B",
+        "name": "Iris and the Tree",
+        "rating": 1800,
+        "tags": [
+          "brute force",
+          "data structures",
+          "dfs and similar",
+          "dsu",
+          "math",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2006/B"
+      },
+      {
+        "slot": 6,
+        "id": "963B",
+        "name": "Destruction of a Tree",
+        "rating": 2000,
+        "tags": [
+          "constructive algorithms",
+          "dfs and similar",
+          "dp",
+          "greedy",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/963/B"
+      }
+    ]
   }
 ]
