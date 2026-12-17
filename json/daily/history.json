@@ -2869,5 +2869,81 @@
         "url": "https://codeforces.com/problemset/problem/691/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1686A",
+        "name": "Everything Everywhere All But One",
+        "rating": 800,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1686/A"
+      },
+      {
+        "slot": 2,
+        "id": "1487B",
+        "name": "Cat Cycle",
+        "rating": 1200,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1487/B"
+      },
+      {
+        "slot": 3,
+        "id": "489A",
+        "name": "SwapSort",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/489/A"
+      },
+      {
+        "slot": 4,
+        "id": "2267D",
+        "name": "Backrooms Hill",
+        "rating": 1400,
+        "tags": [
+          "constructive algorithms",
+          "dp",
+          "greedy",
+          "sortings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2267/D"
+      },
+      {
+        "slot": 5,
+        "id": "741A",
+        "name": "Arpa's loud Owf and Mehrdad's evil plan",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/741/A"
+      },
+      {
+        "slot": 6,
+        "id": "1970C3",
+        "name": "Game on Tree (Hard)",
+        "rating": 1900,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "games",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1970/C3"
+      }
+    ]
   }
 ]
