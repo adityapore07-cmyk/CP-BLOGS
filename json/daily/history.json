@@ -2945,5 +2945,78 @@
         "url": "https://codeforces.com/problemset/problem/1970/C3"
       }
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1969B",
+        "name": "Shifts and Sorting",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1969/B"
+      },
+      {
+        "slot": 2,
+        "id": "365A",
+        "name": "Good Number",
+        "rating": 1100,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/365/A"
+      },
+      {
+        "slot": 3,
+        "id": "719B",
+        "name": "Anatoly and Cockroaches",
+        "rating": 1400,
+        "tags": [
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/719/B"
+      },
+      {
+        "slot": 4,
+        "id": "1837D",
+        "name": "Bracket Coloring",
+        "rating": 1400,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1837/D"
+      },
+      {
+        "slot": 5,
+        "id": "1846E2",
+        "name": "Rudolf and Snowflakes (hard version)",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "brute force",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1846/E2"
+      },
+      {
+        "slot": 6,
+        "id": "1063C",
+        "name": "Dwarves, Hats and Extrasensory Abilities",
+        "rating": 1900,
+        "tags": [
+          "binary search",
+          "constructive algorithms",
+          "geometry",
+          "interactive"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1063/C"
+      }
+    ]
   }
 ]
