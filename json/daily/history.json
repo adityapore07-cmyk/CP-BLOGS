@@ -3018,5 +3018,76 @@
         "url": "https://codeforces.com/problemset/problem/1063/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2043A",
+        "name": "Coin Transformation",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2043/A"
+      },
+      {
+        "slot": 2,
+        "id": "127B",
+        "name": "Canvas Frames",
+        "rating": 1000,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/127/B"
+      },
+      {
+        "slot": 3,
+        "id": "60A",
+        "name": "Where Are My Flakes?",
+        "rating": 1300,
+        "tags": [
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/60/A"
+      },
+      {
+        "slot": 4,
+        "id": "1352E",
+        "name": "Special Elements",
+        "rating": 1500,
+        "tags": [
+          "brute force",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1352/E"
+      },
+      {
+        "slot": 5,
+        "id": "835C",
+        "name": "Star sky",
+        "rating": 1600,
+        "tags": [
+          "dp",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/835/C"
+      },
+      {
+        "slot": 6,
+        "id": "21A",
+        "name": "Jabber ID",
+        "rating": 1900,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/21/A"
+      }
+    ]
   }
 ]
