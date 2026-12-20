@@ -3089,5 +3089,86 @@
         "url": "https://codeforces.com/problemset/problem/21/A"
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "611A",
+        "name": "New Year and Days",
+        "rating": 900,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/611/A"
+      },
+      {
+        "slot": 2,
+        "id": "359A",
+        "name": "Table",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/359/A"
+      },
+      {
+        "slot": 3,
+        "id": "1316B",
+        "name": "String Modification",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "implementation",
+          "sortings",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1316/B"
+      },
+      {
+        "slot": 4,
+        "id": "1198A",
+        "name": "MP3",
+        "rating": 1600,
+        "tags": [
+          "sortings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1198/A"
+      },
+      {
+        "slot": 5,
+        "id": "2171F",
+        "name": "Rae Taylor and Trees (hard version)",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "constructive algorithms",
+          "data structures",
+          "dp",
+          "dsu",
+          "greedy",
+          "implementation",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2171/F"
+      },
+      {
+        "slot": 6,
+        "id": "1264B",
+        "name": "Beautiful Sequence",
+        "rating": 1900,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1264/B"
+      }
+    ]
   }
 ]
