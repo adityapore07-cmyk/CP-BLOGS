@@ -3170,5 +3170,79 @@
         "url": "https://codeforces.com/problemset/problem/1264/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-22",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "237A",
+        "name": "Free Cash",
+        "rating": 1000,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/237/A"
+      },
+      {
+        "slot": 2,
+        "id": "2126D",
+        "name": "This Is the Last Time",
+        "rating": 1200,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2126/D"
+      },
+      {
+        "slot": 3,
+        "id": "1883G1",
+        "name": "Dances (Easy version)",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "greedy",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1883/G1"
+      },
+      {
+        "slot": 4,
+        "id": "1207C",
+        "name": "Gas Pipeline",
+        "rating": 1500,
+        "tags": [
+          "dp",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1207/C"
+      },
+      {
+        "slot": 5,
+        "id": "986B",
+        "name": "Petr and Permutations",
+        "rating": 1800,
+        "tags": [
+          "combinatorics",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/986/B"
+      },
+      {
+        "slot": 6,
+        "id": "1841D",
+        "name": "Pairs of Segments",
+        "rating": 2000,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1841/D"
+      }
+    ]
   }
 ]
