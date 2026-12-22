@@ -3244,5 +3244,86 @@
         "url": "https://codeforces.com/problemset/problem/1841/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1732B",
+        "name": "Ugu",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "dp",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1732/B"
+      },
+      {
+        "slot": 2,
+        "id": "2030C",
+        "name": "A TRUE Battle",
+        "rating": 1100,
+        "tags": [
+          "brute force",
+          "games",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2030/C"
+      },
+      {
+        "slot": 3,
+        "id": "270B",
+        "name": "Multithreading",
+        "rating": 1400,
+        "tags": [
+          "data structures",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/270/B"
+      },
+      {
+        "slot": 4,
+        "id": "723D",
+        "name": "Lakes in Berland",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar",
+          "dsu",
+          "graphs",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/723/D"
+      },
+      {
+        "slot": 5,
+        "id": "1462F",
+        "name": "The Treasure of The Segments",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "data structures",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1462/F"
+      },
+      {
+        "slot": 6,
+        "id": "1638D",
+        "name": "Big Brush",
+        "rating": 2000,
+        "tags": [
+          "constructive algorithms",
+          "data structures",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1638/D"
+      }
+    ]
   }
 ]
