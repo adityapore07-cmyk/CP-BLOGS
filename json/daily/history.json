@@ -3325,5 +3325,84 @@
         "url": "https://codeforces.com/problemset/problem/1638/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-24",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "199A",
+        "name": "Hexadecimal's theorem",
+        "rating": 900,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "implementation",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/199/A"
+      },
+      {
+        "slot": 2,
+        "id": "2138A",
+        "name": "Cake Assignment",
+        "rating": 1100,
+        "tags": [
+          "bitmasks",
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2138/A"
+      },
+      {
+        "slot": 3,
+        "id": "133B",
+        "name": "Unary",
+        "rating": 1200,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/133/B"
+      },
+      {
+        "slot": 4,
+        "id": "1691C",
+        "name": "Sum of Substrings",
+        "rating": 1400,
+        "tags": [
+          "brute force",
+          "constructive algorithms",
+          "greedy",
+          "math",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1691/C"
+      },
+      {
+        "slot": 5,
+        "id": "2271D",
+        "name": "Target Infection",
+        "rating": 1700,
+        "tags": [
+          "binary search",
+          "brute force",
+          "greedy",
+          "implementation",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2271/D"
+      },
+      {
+        "slot": 6,
+        "id": "382B",
+        "name": "Number Busters",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/382/B"
+      }
+    ]
   }
 ]
