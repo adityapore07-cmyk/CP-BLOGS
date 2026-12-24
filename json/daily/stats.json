@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:00:19.059Z",
+  "updatedAt": "2026-12-24T16:30:32.398Z",
   "users": {
     "urabhay10": {
       "name": "Abhay Upadhyay",
@@ -808,7 +808,11 @@
       "name": "Amit Phadke",
       "cfHandle": "amitphadke1405",
       "solves": {},
-      "lateSolves": {},
+      "lateSolves": {
+        "2026-12-12": [
+          "266A"
+        ]
+      },
       "totalSolved": 0,
       "currentStreak": 0,
       "longestStreak": 0,
