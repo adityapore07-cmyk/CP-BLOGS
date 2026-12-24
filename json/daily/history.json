@@ -3404,5 +3404,77 @@
         "url": "https://codeforces.com/problemset/problem/382/B"
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1008A",
+        "name": "Romaji",
+        "rating": 900,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1008/A"
+      },
+      {
+        "slot": 2,
+        "id": "875A",
+        "name": "Classroom Watch",
+        "rating": 1200,
+        "tags": [
+          "brute force",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/875/A"
+      },
+      {
+        "slot": 3,
+        "id": "1556B",
+        "name": "Take Your Places!",
+        "rating": 1300,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1556/B"
+      },
+      {
+        "slot": 4,
+        "id": "568A",
+        "name": "Primes or Palindromes?",
+        "rating": 1600,
+        "tags": [
+          "brute force",
+          "implementation",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/568/A"
+      },
+      {
+        "slot": 5,
+        "id": "1151C",
+        "name": "Problem for Nazar",
+        "rating": 1800,
+        "tags": [
+          "constructive algorithms",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1151/C"
+      },
+      {
+        "slot": 6,
+        "id": "1055C",
+        "name": "Lucky Days",
+        "rating": 1900,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1055/C"
+      }
+    ]
   }
 ]
