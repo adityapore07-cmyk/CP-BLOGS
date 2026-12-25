@@ -3476,5 +3476,84 @@
         "url": "https://codeforces.com/problemset/problem/1055/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2027A",
+        "name": "Rectangle Arrangement",
+        "rating": 800,
+        "tags": [
+          "geometry",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2027/A"
+      },
+      {
+        "slot": 2,
+        "id": "456B",
+        "name": "Fedya and Maths",
+        "rating": 1200,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/456/B"
+      },
+      {
+        "slot": 3,
+        "id": "2121C",
+        "name": "Those Who Are With Us",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2121/C"
+      },
+      {
+        "slot": 4,
+        "id": "1946C",
+        "name": "Tree Cutting",
+        "rating": 1600,
+        "tags": [
+          "binary search",
+          "dp",
+          "greedy",
+          "implementation",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1946/C"
+      },
+      {
+        "slot": 5,
+        "id": "2018C",
+        "name": "Tree Pruning",
+        "rating": 1700,
+        "tags": [
+          "brute force",
+          "dfs and similar",
+          "greedy",
+          "sortings",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2018/C"
+      },
+      {
+        "slot": 6,
+        "id": "2178E",
+        "name": "Flatten or Concatenate",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "divide and conquer",
+          "interactive"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2178/E"
+      }
+    ]
   }
 ]
