@@ -3555,5 +3555,82 @@
         "url": "https://codeforces.com/problemset/problem/2178/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "200B",
+        "name": "Drinks",
+        "rating": 800,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/200/B"
+      },
+      {
+        "slot": 2,
+        "id": "1324C",
+        "name": "Frog Jumps",
+        "rating": 1100,
+        "tags": [
+          "binary search",
+          "data structures",
+          "dfs and similar",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1324/C"
+      },
+      {
+        "slot": 3,
+        "id": "1886B",
+        "name": "Fear of the Dark",
+        "rating": 1200,
+        "tags": [
+          "binary search",
+          "geometry",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1886/B"
+      },
+      {
+        "slot": 4,
+        "id": "510C",
+        "name": "Fox And Names",
+        "rating": 1600,
+        "tags": [
+          "dfs and similar",
+          "graphs",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/510/C"
+      },
+      {
+        "slot": 5,
+        "id": "1051D",
+        "name": "Bicolorings",
+        "rating": 1700,
+        "tags": [
+          "bitmasks",
+          "dp"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1051/D"
+      },
+      {
+        "slot": 6,
+        "id": "1490G",
+        "name": "Old Floppy Drive ",
+        "rating": 1900,
+        "tags": [
+          "binary search",
+          "data structures",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1490/G"
+      }
+    ]
   }
 ]
