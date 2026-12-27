@@ -3632,5 +3632,82 @@
         "url": "https://codeforces.com/problemset/problem/1490/G"
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1985D",
+        "name": "Manhattan Circle",
+        "rating": 900,
+        "tags": [
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1985/D"
+      },
+      {
+        "slot": 2,
+        "id": "1986C",
+        "name": "Update Queries",
+        "rating": 1100,
+        "tags": [
+          "data structures",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1986/C"
+      },
+      {
+        "slot": 3,
+        "id": "2146C",
+        "name": "Wrong Binary Search",
+        "rating": 1300,
+        "tags": [
+          "binary search",
+          "constructive algorithms"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2146/C"
+      },
+      {
+        "slot": 4,
+        "id": "1270C",
+        "name": "Make Good",
+        "rating": 1400,
+        "tags": [
+          "bitmasks",
+          "constructive algorithms",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1270/C"
+      },
+      {
+        "slot": 5,
+        "id": "700B",
+        "name": "Connecting Universities",
+        "rating": 1800,
+        "tags": [
+          "dfs and similar",
+          "dp",
+          "graphs",
+          "trees"
+        ],
+        "url": "https://codeforces.com/problemset/problem/700/B"
+      },
+      {
+        "slot": 6,
+        "id": "490E",
+        "name": "Restoring Increasing Sequence",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "brute force",
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/490/E"
+      }
+    ]
   }
 ]
