@@ -3709,5 +3709,81 @@
         "url": "https://codeforces.com/problemset/problem/490/E"
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "626A",
+        "name": "Robot Sequence",
+        "rating": 1000,
+        "tags": [
+          "brute force",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/626/A"
+      },
+      {
+        "slot": 2,
+        "id": "478A",
+        "name": "Initial Bet",
+        "rating": 1100,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/478/A"
+      },
+      {
+        "slot": 3,
+        "id": "1084B",
+        "name": "Kvass and the Fair Nut",
+        "rating": 1200,
+        "tags": [
+          "greedy",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1084/B"
+      },
+      {
+        "slot": 4,
+        "id": "1771C",
+        "name": "Hossam and Trainees",
+        "rating": 1600,
+        "tags": [
+          "greedy",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1771/C"
+      },
+      {
+        "slot": 5,
+        "id": "439D",
+        "name": "Devu and his Brother",
+        "rating": 1700,
+        "tags": [
+          "binary search",
+          "sortings",
+          "ternary search",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/439/D"
+      },
+      {
+        "slot": 6,
+        "id": "776C",
+        "name": "Molly's Chemicals",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "brute force",
+          "data structures",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/776/C"
+      }
+    ]
   }
 ]
