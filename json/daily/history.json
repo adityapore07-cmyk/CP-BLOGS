@@ -3785,5 +3785,87 @@
         "url": "https://codeforces.com/problemset/problem/776/C"
       }
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "2292C",
+        "name": "Finding Shapes in the Clouds",
+        "rating": 1000,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2292/C"
+      },
+      {
+        "slot": 2,
+        "id": "1550B",
+        "name": "Maximum Cost Deletion",
+        "rating": 1000,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1550/B"
+      },
+      {
+        "slot": 3,
+        "id": "2124C",
+        "name": "Subset Multiplication",
+        "rating": 1300,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2124/C"
+      },
+      {
+        "slot": 4,
+        "id": "253B",
+        "name": "Physics Practical",
+        "rating": 1400,
+        "tags": [
+          "binary search",
+          "dp",
+          "sortings",
+          "two pointers"
+        ],
+        "url": "https://codeforces.com/problemset/problem/253/B"
+      },
+      {
+        "slot": 5,
+        "id": "1512G",
+        "name": "Short Task",
+        "rating": 1700,
+        "tags": [
+          "brute force",
+          "dp",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1512/G"
+      },
+      {
+        "slot": 6,
+        "id": "2035D",
+        "name": "Yet Another Real Number Problem",
+        "rating": 1800,
+        "tags": [
+          "binary search",
+          "data structures",
+          "divide and conquer",
+          "greedy",
+          "implementation",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2035/D"
+      }
+    ]
   }
 ]
