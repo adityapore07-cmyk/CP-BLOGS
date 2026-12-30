@@ -3867,5 +3867,85 @@
         "url": "https://codeforces.com/problemset/problem/2035/D"
       }
     ]
+  },
+  {
+    "date": "2026-12-31",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1881A",
+        "name": "Don't Try to Count",
+        "rating": 800,
+        "tags": [
+          "brute force",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1881/A"
+      },
+      {
+        "slot": 2,
+        "id": "2218D",
+        "name": "The 67th OEIS Problem",
+        "rating": 1100,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2218/D"
+      },
+      {
+        "slot": 3,
+        "id": "445A",
+        "name": "DZY Loves Chessboard",
+        "rating": 1200,
+        "tags": [
+          "dfs and similar",
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/445/A"
+      },
+      {
+        "slot": 4,
+        "id": "2153C",
+        "name": "Symmetrical Polygons",
+        "rating": 1500,
+        "tags": [
+          "constructive algorithms",
+          "geometry",
+          "greedy",
+          "implementation",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2153/C"
+      },
+      {
+        "slot": 5,
+        "id": "93A",
+        "name": "Frames",
+        "rating": 1700,
+        "tags": [
+          "implementation"
+        ],
+        "url": "https://codeforces.com/problemset/problem/93/A"
+      },
+      {
+        "slot": 6,
+        "id": "2114F",
+        "name": "Small Operations",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "brute force",
+          "dfs and similar",
+          "dp",
+          "math",
+          "number theory",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2114/F"
+      }
+    ]
   }
 ]
