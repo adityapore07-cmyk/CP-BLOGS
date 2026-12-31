@@ -3947,5 +3947,77 @@
         "url": "https://codeforces.com/problemset/problem/2114/F"
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1551A",
+        "name": "Polycarp and Coins",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1551/A"
+      },
+      {
+        "slot": 2,
+        "id": "412C",
+        "name": "Pattern",
+        "rating": 1200,
+        "tags": [
+          "implementation",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/412/C"
+      },
+      {
+        "slot": 3,
+        "id": "1174C",
+        "name": "Ehab and a Special Coloring Problem",
+        "rating": 1300,
+        "tags": [
+          "constructive algorithms",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1174/C"
+      },
+      {
+        "slot": 4,
+        "id": "1282B2",
+        "name": "K for the Price of One (Hard Version)",
+        "rating": 1600,
+        "tags": [
+          "dp",
+          "greedy",
+          "sortings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1282/B2"
+      },
+      {
+        "slot": 5,
+        "id": "605A",
+        "name": "Sorting Railway Cars",
+        "rating": 1600,
+        "tags": [
+          "constructive algorithms",
+          "greedy"
+        ],
+        "url": "https://codeforces.com/problemset/problem/605/A"
+      },
+      {
+        "slot": 6,
+        "id": "615D",
+        "name": "Multipliers",
+        "rating": 2000,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/615/D"
+      }
+    ]
   }
 ]
