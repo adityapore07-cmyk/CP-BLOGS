@@ -4019,5 +4019,81 @@
         "url": "https://codeforces.com/problemset/problem/615/D"
       }
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "problems": [
+      {
+        "slot": 1,
+        "id": "1472A",
+        "name": "Cards for Friends",
+        "rating": 800,
+        "tags": [
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1472/A"
+      },
+      {
+        "slot": 2,
+        "id": "2204C",
+        "name": "Spring",
+        "rating": 1000,
+        "tags": [
+          "math",
+          "number theory"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2204/C"
+      },
+      {
+        "slot": 3,
+        "id": "2295E",
+        "name": "Division Path",
+        "rating": 1300,
+        "tags": [
+          "dp",
+          "graphs"
+        ],
+        "url": "https://codeforces.com/problemset/problem/2295/E"
+      },
+      {
+        "slot": 4,
+        "id": "1774B",
+        "name": "Coloring",
+        "rating": 1500,
+        "tags": [
+          "constructive algorithms",
+          "greedy",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1774/B"
+      },
+      {
+        "slot": 5,
+        "id": "1332D",
+        "name": "Walk on Matrix",
+        "rating": 1700,
+        "tags": [
+          "bitmasks",
+          "constructive algorithms",
+          "math"
+        ],
+        "url": "https://codeforces.com/problemset/problem/1332/D"
+      },
+      {
+        "slot": 6,
+        "id": "514C",
+        "name": "Watto and Mechanism",
+        "rating": 2000,
+        "tags": [
+          "binary search",
+          "data structures",
+          "hashing",
+          "string suffix structures",
+          "strings"
+        ],
+        "url": "https://codeforces.com/problemset/problem/514/C"
+      }
+    ]
   }
 ]
